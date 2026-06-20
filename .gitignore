@@ -1,0 +1,16 @@
+# Python backend
+backend/.env
+backend/venv/
+backend/__pycache__/
+backend/chroma_store/
+backend/data/
+backend/model_cache/
+
+# React frontend
+frontend/node_modules/
+frontend/dist/
+
+# Local/editor files
+.env
+.DS_Store
+Thumbs.db
